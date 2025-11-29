@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunkhot_cross_words"]=self["webpackChunkhot_cross_words"]||[]).push([[152],{5800:function(s,r,o){o.r(r),o.d(r,{default:function(){return p}});var n=o(4108);const t={class:"about"},c=(0,n.QD)("h1",null,"Hot Cross Words",-1),u=(0,n.QD)("p",null,"Simple little crossword app.",-1),e=[c,u];function l(s,r){return(0,n.Wz)(),(0,n.An)("div",t,e)}var a=o(4100);const d={},i=(0,a.c)(d,[["render",l]]);var p=i}}]);
+//# sourceMappingURL=about.417b5414.js.map
